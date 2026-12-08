@@ -10,8 +10,8 @@ import os
 
 ENTRY = (
     "Three stars: great sunlight, ambitious playlists, but I've been "
-    "'almost watered' for eleven days and my leaves are filing a "
-    "formal complaint."
+    "'almost watered' for eleven days and my leaves have filed a "
+    "formal complaint with HR."
 )
 
 MAX_CHARS = 199
